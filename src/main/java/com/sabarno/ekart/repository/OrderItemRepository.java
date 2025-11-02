@@ -1,0 +1,11 @@
+package com.sabarno.ekart.repository;
+
+import java.util.UUID;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.sabarno.ekart.entity.OrderItem;
+
+public interface OrderItemRepository extends JpaRepository<OrderItem, UUID>{
+
+}
